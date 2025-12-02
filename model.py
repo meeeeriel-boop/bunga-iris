@@ -4,11 +4,12 @@ from sklearn.metrics import accuracy_score
 from sklearn.model_selection import train_test_split
 import joblib
 
+
 # random seed
 seed = 42
 
 # Read original dataset
-iris_df = pd.read_csv("data/iris.csv")
+iris_df = pd.read_csv("iris.csv")
 iris_df.sample(frac=1, random_state=seed)
 
 # selecting features and target data
